@@ -1,0 +1,1 @@
+console.log('NextHire Job Portal Loaded');

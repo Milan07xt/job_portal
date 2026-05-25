@@ -1,0 +1,62 @@
+body{
+background:#0f172a;
+color:white;
+font-family:Arial;
+margin:0;
+padding:0;
+}
+
+.navbar{
+padding:20px;
+background:rgba(255,255,255,0.05);
+}
+
+.hero{
+padding:100px;
+text-align:center;
+}
+
+.hero h1{
+font-size:60px;
+}
+
+button{
+padding:15px 30px;
+margin:10px;
+border:none;
+border-radius:12px;
+background:linear-gradient(to right,#4f46e5,#7c3aed);
+color:white;
+cursor:pointer;
+}
+
+.jobs{
+display:flex;
+gap:20px;
+padding:50px;
+}
+
+.job-card{
+padding:30px;
+background:rgba(255,255,255,0.08);
+border-radius:20px;
+}
+
+footer {
+  margin-top: 50px;
+  padding-top: 20px;
+  border-top: 1px solid #4f46e5;
+  text-align: center;
+  font-size: 14px;
+}
+
+footer a {
+  color: #4f46e5;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+footer a:hover {
+  color: #7c3aed;
+  text-decoration: underline;
+}
